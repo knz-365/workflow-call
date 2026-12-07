@@ -1,4 +1,4 @@
-name: Workflow-call
+name: CI
 on:
     workflow_dispatch:
 jobs:
@@ -6,4 +6,6 @@ jobs:
         runs-on: ubuntu-latest
         steps:
             - name: test
-              run: echo "Hello World"
+              run: echo "Hello World - CI"
+    workflow-call:
+        uses: ./.github/workflows/workflow-call.yaml
