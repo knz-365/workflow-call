@@ -1,0 +1,19 @@
+name: Workflow-parametros
+on:
+    workflow_call:
+        inputs:
+            param1:
+                required: true
+                type: string
+            param2:
+                required: true
+                type: string
+jobs:
+    parametros:
+        runs-on: ubuntu-latest
+        steps:
+            - name: parametros
+              run: |
+                  echo "Hello World - Parametros"
+                  echo "Parametro 1: ${{ inputs.param1 }}"
+                  echo "Parametro 2: ${{ inputs.param2 }}"
