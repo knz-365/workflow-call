@@ -27,5 +27,6 @@ jobs:
         needs: workflow-call
         uses: knz-365/workflow-call/.github/workflows/workflow-param.yaml@main
         with:
-            param1: value1
-            param2: value2
+            param1: ${{ inputs.param1 }}
+            param2: ${{ inputs.param2 }}
+            environment: ${{ inputs.environment }}
