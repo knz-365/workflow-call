@@ -8,6 +8,10 @@ on:
             param2:
                 required: true
                 type: string
+            environment:
+                required: false
+                type: string
+                default: "dev"
 jobs:
     parametros:
         runs-on: ubuntu-latest
@@ -17,3 +21,4 @@ jobs:
                   echo "Hello World - Parametros"
                   echo "Parametro 1: ${{ inputs.param1 }}"
                   echo "Parametro 2: ${{ inputs.param2 }}"
+                  echo "Parametro 3: ${{ inputs.environment }}"
