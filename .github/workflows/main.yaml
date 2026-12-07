@@ -35,3 +35,6 @@ jobs:
         uses: knz-365/workflow-call/.github/workflows/workflow-secrets.yaml@main
         secrets:
             segredo: ${{ secrets.SEGREDO }}
+    workflow-inherit:
+        secrets: inherit
+        uses: knz-365/workflow-call/.github/workflows/workflow-inherit.yaml@main
