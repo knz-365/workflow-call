@@ -8,8 +8,10 @@ jobs:
             - name: test
               run: echo "Hello World - CI"
     workflow-call:
+        needs: test
         uses: knz-365/workflow-call/.github/workflows/workflow-call.yaml@main
     workflow-param:
+        needs: workflow-call
         uses: knz-365/workflow-call/.github/workflows/workflow-param.yaml@main
         with:
             param1: value1
