@@ -10,3 +10,5 @@ if git diff --cached --quiet; then
 fi
 
 git commit -m "${*:-Atualiza arquivos do repositório}"
+
+git push
