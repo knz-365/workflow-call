@@ -30,3 +30,8 @@ jobs:
             param1: ${{ inputs.param1 }}
             param2: ${{ inputs.param2 }}
             environment: ${{ inputs.environment }}
+
+    workflow-secrets:
+        uses: knz-365/workflow-call/.github/workflows/workflow-secrets.yaml@main
+        secrets:
+            segredo: ${{ secrets.SEGREDO }}
