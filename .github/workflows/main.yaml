@@ -1,19 +1,19 @@
 name: CI
 on:
     workflow_dispatch:
-    input:
-        param1:
-            required: true
-            type: string
-            default: "Valor default"
-        param2:
-            required: true
-            type: string
-            default: "Valor default"
-        environment:
-            required: false
-            type: string
-            default: "release"
+        inputs:
+            param1:
+                required: true
+                type: string
+                default: "Valor default"
+            param2:
+                required: true
+                type: string
+                default: "Valor default"
+            environment:
+                required: false
+                type: string
+                default: "release"
 jobs:
     test:
         runs-on: ubuntu-latest
